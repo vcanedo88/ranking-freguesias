@@ -40,20 +40,20 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 39,Fluminense x Internacional,Interestadual,Todas,30,Fluminense,Internacional,52.5,30,10,9,11,3,0,2014-06-01,N,Equilíbrio,14,58.9,15,36.9
 40,Corinthians x Cruzeiro,Interestadual,Todas,30,Cruzeiro,Corinthians,52.4,30,12,7,11,2,1,2012-07-25,N,Equilíbrio,15,63.0,15,38.2
 41,Grêmio x Internacional,Local,Todas,30,Grêmio,Internacional,52.3,30,10,10,10,6,1,2020-08-05,N,Equilíbrio,15,52.7,15,37.4
-42,Vasco x Atlético-MG,Interestadual,Todas,30,Atlético-MG,Vasco,52.3,30,13,6,11,1,0,2007-10-21,N,Equilíbrio,15,68.8,15,32.0
-43,Corinthians x São Paulo,Local,Todas,30,São Paulo,Corinthians,51.9,30,11,11,8,2,1,2018-11-10,N,Equilíbrio,15,78.8,15,20.8
-44,Botafogo x Atlético-MG,Interestadual,Todas,30,Botafogo,Atlético-MG,51.9,30,12,6,12,3,1,2013-08-22,N,Equilíbrio,15,71.9,14,18.1
-45,Flamengo x Palmeiras,Interestadual,Todas,30,Flamengo,Palmeiras,51.3,30,10,12,8,3,2,2015-08-16,N,Equilíbrio,13,59.5,13,41.1
-46,Vasco x Botafogo,Local,Todas,30,Botafogo,Vasco,51.2,30,13,7,10,1,2,2018-06-02,N,Equilíbrio,14,59.9,16,47.5
-47,Fluminense x Botafogo,Local,Todas,30,Fluminense,Botafogo,51.0,30,13,6,11,3,0,2017-11-04,N,Equilíbrio,18,51.4,12,42.5
-48,Internacional x Cruzeiro,Interestadual,Todas,30,Internacional,Cruzeiro,50.8,30,11,9,10,1,0,2008-11-30,N,Equilíbrio,16,61.2,14,34.1
-49,Fluminense x Corinthians,Interestadual,Todas,30,Corinthians,Fluminense,50.7,30,11,8,11,3,0,2015-05-24,N,Equilíbrio,15,60.6,15,29.4
-50,Flamengo x São Paulo,Interestadual,Todas,30,São Paulo,Flamengo,50.5,30,11,9,10,2,1,2015-05-10,N,Equilíbrio,15,57.7,15,37.9
-51,Corinthians x Santos,Local,Todas,30,Corinthians,Santos,50.4,30,10,11,9,3,0,2018-03-04,N,Equilíbrio,15,59.5,15,31.7
-52,Fluminense x Cruzeiro,Interestadual,Todas,30,Fluminense,Cruzeiro,49.8,30,12,8,10,1,1,2011-09-07,N,Equilíbrio,14,64.4,16,35.6
-53,Vasco x Cruzeiro,Interestadual,Todas,30,Cruzeiro,Vasco,49.8,30,12,10,8,0,0,2010-08-28,N,Equilíbrio,15,55.1,15,44.6
-54,Santos x Cruzeiro,Interestadual,Todas,30,Cruzeiro,Santos,49.0,30,11,7,12,2,0,2010-06-02,N,Equilíbrio,15,47.0,15,42.7
-55,Corinthians x Grêmio,Interestadual,Todas,30,Corinthians,Grêmio,48.4,30,9,15,6,1,1,2012-09-08,N,Equilíbrio,15,47.0,15,48.0
+42,Corinthians x São Paulo,Local,Todas,30,São Paulo,Corinthians,51.9,30,11,11,8,2,1,2018-11-10,N,Equilíbrio,15,78.8,15,20.8
+43,Botafogo x Atlético-MG,Interestadual,Todas,30,Botafogo,Atlético-MG,51.9,30,12,6,12,3,1,2013-08-22,N,Equilíbrio,15,71.9,14,18.1
+44,Flamengo x Palmeiras,Interestadual,Todas,30,Flamengo,Palmeiras,51.3,30,10,12,8,3,2,2015-08-16,N,Equilíbrio,13,59.5,13,41.1
+45,Vasco x Botafogo,Local,Todas,30,Botafogo,Vasco,51.2,30,13,7,10,1,2,2018-06-02,N,Equilíbrio,14,59.9,16,47.5
+46,Fluminense x Botafogo,Local,Todas,30,Fluminense,Botafogo,51.0,30,13,6,11,3,0,2017-11-04,N,Equilíbrio,18,51.4,12,42.5
+47,Internacional x Cruzeiro,Interestadual,Todas,30,Internacional,Cruzeiro,50.8,30,11,9,10,1,0,2008-11-30,N,Equilíbrio,16,61.2,14,34.1
+48,Fluminense x Corinthians,Interestadual,Todas,30,Corinthians,Fluminense,50.7,30,11,8,11,3,0,2015-05-24,N,Equilíbrio,15,60.6,15,29.4
+49,Flamengo x São Paulo,Interestadual,Todas,30,São Paulo,Flamengo,50.5,30,11,9,10,2,1,2015-05-10,N,Equilíbrio,15,57.7,15,37.9
+50,Corinthians x Santos,Local,Todas,30,Corinthians,Santos,50.4,30,10,11,9,3,0,2018-03-04,N,Equilíbrio,15,59.5,15,31.7
+51,Fluminense x Cruzeiro,Interestadual,Todas,30,Fluminense,Cruzeiro,49.8,30,12,8,10,1,1,2011-09-07,N,Equilíbrio,14,64.4,16,35.6
+52,Vasco x Cruzeiro,Interestadual,Todas,30,Cruzeiro,Vasco,49.8,30,12,10,8,0,0,2010-08-28,N,Equilíbrio,15,55.1,15,44.6
+53,Corinthians x Grêmio,Interestadual,Todas,30,Corinthians,Grêmio,49.4,30,9,15,6,1,1,2013-07-31,N,Equilíbrio,15,48.6,15,48.6
+54,Vasco x Atlético-MG,Interestadual,Todas,30,Atlético-MG,Vasco,49.2,30,12,6,12,1,0,2008-07-31,N,Equilíbrio,15,61.3,15,32.5
+55,Santos x Cruzeiro,Interestadual,Todas,30,Cruzeiro,Santos,49.0,30,11,7,12,2,0,2010-06-02,N,Equilíbrio,15,47.0,15,42.7
 56,Corinthians x Palmeiras,Local,Todas,30,Palmeiras,Corinthians,48.2,30,11,13,6,2,2,2019-08-04,N,Equilíbrio,14,62.5,16,38.7
 57,Fluminense x Santos,Interestadual,Todas,30,Fluminense,Santos,48.2,30,12,7,11,0,0,2011-08-24,N,Equilíbrio,15,63.6,15,32.9
 58,Botafogo x Corinthians,Interestadual,Todas,30,Botafogo,Corinthians,48.2,30,12,8,10,0,0,2010-06-06,N,Equilíbrio,15,67.6,15,28.9
@@ -93,26 +93,26 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 26,Botafogo x Cruzeiro,Interestadual,Todas,20,Cruzeiro,Botafogo,57.4,20,8,9,3,1,0,2016-06-01,N,Vantagem,10,47.0,10,63.4
 27,Vasco x Internacional,Interestadual,Todas,20,Internacional,Vasco,57.3,20,10,4,6,0,0,2012-07-28,N,Vantagem,10,66.7,10,47.9
 28,Palmeiras x Internacional,Interestadual,Todas,20,Palmeiras,Internacional,57.0,20,10,6,4,0,1,2018-04-22,N,Vantagem,10,76.1,10,43.7
-29,São Paulo x Atlético-MG,Interestadual,Todas,20,Atlético-MG,São Paulo,56.8,20,8,8,4,1,0,2018-05-05,N,Vantagem,10,72.7,10,35.5
-30,Botafogo x Palmeiras,Interestadual,Todas,20,Palmeiras,Botafogo,56.5,20,10,5,5,1,1,2017-11-27,N,Vantagem,10,58.2,9,50.5
-31,Santos x Atlético-MG,Interestadual,Todas,20,Atlético-MG,Santos,56.5,20,9,4,7,2,0,2018-08-12,N,Vantagem,10,79.1,10,24.2
-32,Flamengo x Palmeiras,Interestadual,Todas,20,Flamengo,Palmeiras,56.3,20,8,8,4,3,2,2020-09-27,N,Vantagem,8,70.9,8,44.6
-33,Grêmio x Cruzeiro,Interestadual,Todas,20,Cruzeiro,Grêmio,56.2,20,10,4,6,2,1,2017-08-16,N,Vantagem,10,61.6,10,50.8
-34,Vasco x Grêmio,Interestadual,Todas,20,Grêmio,Vasco,55.6,20,10,4,6,0,0,2015-07-11,N,Vantagem,10,88.9,10,22.3
-35,São Paulo x Grêmio,Interestadual,Todas,20,Grêmio,São Paulo,55.5,20,9,5,6,1,0,2017-07-24,N,Vantagem,10,91.0,10,15.4
-36,Fluminense x Grêmio,Interestadual,Todas,20,Grêmio,Fluminense,55.3,20,11,3,6,0,1,2017-06-15,N,Vantagem,10,67.2,10,50.1
-37,Corinthians x Santos,Local,Todas,20,Corinthians,Santos,54.5,20,8,6,6,2,0,2021-02-17,N,Equilíbrio,9,63.3,11,38.3
-38,Internacional x Cruzeiro,Interestadual,Todas,20,Internacional,Cruzeiro,54.5,20,8,6,6,1,0,2013-09-29,N,Equilíbrio,11,61.7,9,39.7
-39,São Paulo x Cruzeiro,Interestadual,Todas,20,São Paulo,Cruzeiro,54.4,20,11,2,7,0,1,2015-07-26,N,Equilíbrio,10,75.4,10,39.0
-40,Vasco x Atlético-MG,Interestadual,Todas,20,Atlético-MG,Vasco,54.3,20,9,4,7,1,0,2013-09-22,N,Equilíbrio,10,64.8,10,38.6
+29,Corinthians x Grêmio,Interestadual,Todas,20,Corinthians,Grêmio,56.9,20,7,11,2,1,0,2017-06-25,N,Vantagem,10,44.7,10,63.8
+30,São Paulo x Atlético-MG,Interestadual,Todas,20,Atlético-MG,São Paulo,56.8,20,8,8,4,1,0,2018-05-05,N,Vantagem,10,72.7,10,35.5
+31,Botafogo x Palmeiras,Interestadual,Todas,20,Palmeiras,Botafogo,56.5,20,10,5,5,1,1,2017-11-27,N,Vantagem,10,58.2,9,50.5
+32,Santos x Atlético-MG,Interestadual,Todas,20,Atlético-MG,Santos,56.5,20,9,4,7,2,0,2018-08-12,N,Vantagem,10,79.1,10,24.2
+33,Flamengo x Palmeiras,Interestadual,Todas,20,Flamengo,Palmeiras,56.3,20,8,8,4,3,2,2020-09-27,N,Vantagem,8,70.9,8,44.6
+34,Grêmio x Cruzeiro,Interestadual,Todas,20,Cruzeiro,Grêmio,56.2,20,10,4,6,2,1,2017-08-16,N,Vantagem,10,61.6,10,50.8
+35,Vasco x Grêmio,Interestadual,Todas,20,Grêmio,Vasco,55.6,20,10,4,6,0,0,2015-07-11,N,Vantagem,10,88.9,10,22.3
+36,São Paulo x Grêmio,Interestadual,Todas,20,Grêmio,São Paulo,55.5,20,9,5,6,1,0,2017-07-24,N,Vantagem,10,91.0,10,15.4
+37,Fluminense x Grêmio,Interestadual,Todas,20,Grêmio,Fluminense,55.3,20,11,3,6,0,1,2017-06-15,N,Vantagem,10,67.2,10,50.1
+38,Corinthians x Santos,Local,Todas,20,Corinthians,Santos,54.5,20,8,6,6,2,0,2021-02-17,N,Equilíbrio,9,63.3,11,38.3
+39,Internacional x Cruzeiro,Interestadual,Todas,20,Internacional,Cruzeiro,54.5,20,8,6,6,1,0,2013-09-29,N,Equilíbrio,11,61.7,9,39.7
+40,São Paulo x Cruzeiro,Interestadual,Todas,20,São Paulo,Cruzeiro,54.4,20,11,2,7,0,1,2015-07-26,N,Equilíbrio,10,75.4,10,39.0
 41,Fluminense x São Paulo,Interestadual,Todas,20,Fluminense,São Paulo,54.2,20,9,5,6,0,0,2017-06-25,N,Equilíbrio,10,75.8,10,32.7
 42,Botafogo x Grêmio,Interestadual,Todas,20,Grêmio,Botafogo,52.4,20,9,3,8,1,0,2016-09-04,N,Equilíbrio,10,62.3,10,37.5
 43,Botafogo x Internacional,Interestadual,Todas,20,Internacional,Botafogo,52.4,20,10,2,8,0,0,2014-04-27,N,Equilíbrio,10,69.1,10,35.8
 44,Corinthians x Internacional,Interestadual,Todas,20,Internacional,Corinthians,52.3,20,6,11,3,1,0,2018-05-27,N,Equilíbrio,10,61.8,10,37.0
-45,Corinthians x Grêmio,Interestadual,Todas,20,Corinthians,Grêmio,52.1,20,6,11,3,1,0,2016-08-14,N,Equilíbrio,9,37.9,11,58.5
-46,Santos x Cruzeiro,Interestadual,Todas,20,Cruzeiro,Santos,51.7,20,8,4,8,2,0,2014-11-05,N,Equilíbrio,9,45.0,11,47.4
-47,Flamengo x São Paulo,Interestadual,Todas,20,São Paulo,Flamengo,51.6,20,8,4,8,2,1,2020-11-01,N,Equilíbrio,10,56.9,10,39.5
-48,Fluminense x Cruzeiro,Interestadual,Todas,20,Fluminense,Cruzeiro,51.5,20,8,6,6,1,1,2016-07-17,N,Equilíbrio,10,66.2,10,36.1
+45,Santos x Cruzeiro,Interestadual,Todas,20,Cruzeiro,Santos,51.7,20,8,4,8,2,0,2014-11-05,N,Equilíbrio,9,45.0,11,47.4
+46,Flamengo x São Paulo,Interestadual,Todas,20,São Paulo,Flamengo,51.6,20,8,4,8,2,1,2020-11-01,N,Equilíbrio,10,56.9,10,39.5
+47,Fluminense x Cruzeiro,Interestadual,Todas,20,Fluminense,Cruzeiro,51.5,20,8,6,6,1,1,2016-07-17,N,Equilíbrio,10,66.2,10,36.1
+48,Vasco x Atlético-MG,Interestadual,Todas,20,Atlético-MG,Vasco,50.0,20,8,4,8,1,0,2015-05-31,N,Equilíbrio,10,54.6,10,39.3
 49,Fluminense x Vasco,Local,Todas,20,Vasco,Fluminense,49.9,20,6,6,8,2,1,2020-12-13,N,Equilíbrio,9,68.8,11,23.0
 50,Vasco x Botafogo,Local,Todas,20,Botafogo,Vasco,49.8,20,9,4,7,0,2,2021-03-21,N,Equilíbrio,8,59.1,12,52.0
 51,Botafogo x Corinthians,Interestadual,Todas,20,Corinthians,Botafogo,49.7,20,9,3,8,0,0,2016-06-19,N,Equilíbrio,10,75.8,10,23.6
@@ -139,22 +139,22 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 6,Flamengo x Atlético-MG,Interestadual,Todas,10,Flamengo,Atlético-MG,73.6,10,7,2,1,1,1,2024-07-03,N,Freguesia,5,67.5,5,88.0
 7,Botafogo x Atlético-MG,Interestadual,Todas,10,Botafogo,Atlético-MG,71.9,10,6,2,2,1,0,2022-11-07,N,Freguesia,4,100.0,5,33.3
 8,Flamengo x Vasco,Local,Todas,10,Flamengo,Vasco,71.0,10,6,4,0,1,0,2024-06-02,N,Freguesia,6,58.6,4,81.9
-9,Flamengo x Palmeiras,Interestadual,Todas,10,Flamengo,Palmeiras,68.8,10,5,3,2,2,0,2023-11-08,N,Freguesia,5,67.6,4,40.2
-10,Vasco x São Paulo,Interestadual,Todas,10,São Paulo,Vasco,67.9,10,6,1,3,1,0,2021-07-28,N,Freguesia,5,80.6,5,48.1
-11,Fluminense x Internacional,Interestadual,Todas,10,Fluminense,Internacional,67.8,10,5,3,2,2,0,2023-10-04,N,Freguesia,4,65.5,6,57.6
-12,Palmeiras x Grêmio,Interestadual,Todas,10,Palmeiras,Grêmio,66.7,10,6,2,2,0,0,2021-07-07,N,Freguesia,5,100.0,5,33.3
-13,Internacional x Atlético-MG,Interestadual,Todas,10,Atlético-MG,Internacional,66.7,10,6,2,2,0,0,2022-04-10,N,Freguesia,5,80.0,5,53.3
-14,Internacional x Cruzeiro,Interestadual,Todas,10,Internacional,Cruzeiro,65.0,10,5,3,2,1,0,2019-08-07,N,Freguesia,5,67.6,5,54.6
-15,Palmeiras x Santos,Local,Todas,10,Palmeiras,Santos,64.5,10,5,3,2,2,0,2024-03-31,N,Vantagem clara,5,85.4,5,28.1
-16,Flamengo x Cruzeiro,Interestadual,Todas,10,Flamengo,Cruzeiro,64.2,10,5,3,2,1,0,2023-05-27,N,Vantagem clara,5,74.1,5,46.3
-17,Palmeiras x Atlético-MG,Interestadual,Todas,10,Palmeiras,Atlético-MG,64.2,10,5,3,2,1,0,2023-05-28,N,Vantagem clara,5,46.3,5,74.1
-18,São Paulo x Atlético-MG,Interestadual,Todas,10,Atlético-MG,São Paulo,64.2,10,5,3,2,1,0,2023-08-06,N,Vantagem clara,5,72.2,5,48.1
-19,Corinthians x Internacional,Interestadual,Todas,10,Internacional,Corinthians,63.8,10,5,3,2,1,0,2023-08-05,N,Vantagem clara,5,74.1,5,45.4
-20,Flamengo x Santos,Interestadual,Todas,10,Flamengo,Santos,63.3,10,6,1,3,0,0,2021-08-28,N,Vantagem clara,5,60.0,5,66.7
-21,Fluminense x São Paulo,Interestadual,Todas,10,Fluminense,São Paulo,63.3,10,6,1,3,0,0,2022-07-17,N,Vantagem clara,5,100.0,5,26.7
-22,Vasco x Santos,Interestadual,Todas,10,Santos,Vasco,63.3,10,6,1,3,0,0,2019-05-12,N,Vantagem clara,5,66.7,5,60.0
-23,Vasco x Internacional,Interestadual,Todas,10,Internacional,Vasco,63.3,10,6,1,3,0,0,2020-10-18,N,Vantagem clara,5,66.7,5,60.0
-24,Corinthians x Grêmio,Interestadual,Todas,10,Corinthians,Grêmio,63.3,10,4,6,0,1,0,2021-12-05,N,Vantagem clara,5,46.3,5,72.2
+9,Corinthians x Grêmio,Interestadual,Todas,10,Corinthians,Grêmio,69.2,10,5,5,0,1,0,2023-09-18,N,Freguesia,5,59.3,5,72.2
+10,Flamengo x Palmeiras,Interestadual,Todas,10,Flamengo,Palmeiras,68.8,10,5,3,2,2,0,2023-11-08,N,Freguesia,5,67.6,4,40.2
+11,Vasco x São Paulo,Interestadual,Todas,10,São Paulo,Vasco,67.9,10,6,1,3,1,0,2021-07-28,N,Freguesia,5,80.6,5,48.1
+12,Fluminense x Internacional,Interestadual,Todas,10,Fluminense,Internacional,67.8,10,5,3,2,2,0,2023-10-04,N,Freguesia,4,65.5,6,57.6
+13,Palmeiras x Grêmio,Interestadual,Todas,10,Palmeiras,Grêmio,66.7,10,6,2,2,0,0,2021-07-07,N,Freguesia,5,100.0,5,33.3
+14,Internacional x Atlético-MG,Interestadual,Todas,10,Atlético-MG,Internacional,66.7,10,6,2,2,0,0,2022-04-10,N,Freguesia,5,80.0,5,53.3
+15,Internacional x Cruzeiro,Interestadual,Todas,10,Internacional,Cruzeiro,65.0,10,5,3,2,1,0,2019-08-07,N,Freguesia,5,67.6,5,54.6
+16,Palmeiras x Santos,Local,Todas,10,Palmeiras,Santos,64.5,10,5,3,2,2,0,2024-03-31,N,Vantagem clara,5,85.4,5,28.1
+17,Flamengo x Cruzeiro,Interestadual,Todas,10,Flamengo,Cruzeiro,64.2,10,5,3,2,1,0,2023-05-27,N,Vantagem clara,5,74.1,5,46.3
+18,Palmeiras x Atlético-MG,Interestadual,Todas,10,Palmeiras,Atlético-MG,64.2,10,5,3,2,1,0,2023-05-28,N,Vantagem clara,5,46.3,5,74.1
+19,São Paulo x Atlético-MG,Interestadual,Todas,10,Atlético-MG,São Paulo,64.2,10,5,3,2,1,0,2023-08-06,N,Vantagem clara,5,72.2,5,48.1
+20,Corinthians x Internacional,Interestadual,Todas,10,Internacional,Corinthians,63.8,10,5,3,2,1,0,2023-08-05,N,Vantagem clara,5,74.1,5,45.4
+21,Flamengo x Santos,Interestadual,Todas,10,Flamengo,Santos,63.3,10,6,1,3,0,0,2021-08-28,N,Vantagem clara,5,60.0,5,66.7
+22,Fluminense x São Paulo,Interestadual,Todas,10,Fluminense,São Paulo,63.3,10,6,1,3,0,0,2022-07-17,N,Vantagem clara,5,100.0,5,26.7
+23,Vasco x Santos,Interestadual,Todas,10,Santos,Vasco,63.3,10,6,1,3,0,0,2019-05-12,N,Vantagem clara,5,66.7,5,60.0
+24,Vasco x Internacional,Interestadual,Todas,10,Internacional,Vasco,63.3,10,6,1,3,0,0,2020-10-18,N,Vantagem clara,5,66.7,5,60.0
 25,Fluminense x Botafogo,Local,Todas,10,Botafogo,Fluminense,62.8,10,6,1,3,0,0,2023-10-08,N,Vantagem clara,5,70.1,5,56.2
 26,Flamengo x Internacional,Interestadual,Todas,10,Flamengo,Internacional,62.1,10,4,5,1,1,0,2023-04-23,N,Vantagem clara,5,61.1,5,54.6
 27,Fluminense x Cruzeiro,Interestadual,Todas,10,Fluminense,Cruzeiro,62.1,10,5,2,3,1,0,2022-06-23,N,Vantagem clara,5,61.1,5,54.6
@@ -177,7 +177,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 44,Botafogo x Internacional,Interestadual,Todas,10,Botafogo,Internacional,53.3,10,5,1,4,0,0,2022-06-19,N,Equilíbrio,5,66.7,5,40.0
 45,Corinthians x Santos,Local,Todas,10,Corinthians,Santos,52.8,10,4,3,3,1,0,2023-06-21,N,Equilíbrio,5,60.9,5,36.8
 46,Fluminense x Corinthians,Interestadual,Todas,10,Corinthians,Fluminense,52.7,10,4,2,4,1,0,2022-09-15,N,Equilíbrio,6,51.2,4,41.7
-47,Vasco x Atlético-MG,Interestadual,Todas,10,Atlético-MG,Vasco,52.5,10,4,2,4,1,0,2021-01-23,N,Equilíbrio,4,75.9,6,27.9
+47,Vasco x Atlético-MG,Interestadual,Todas,10,Atlético-MG,Vasco,52.5,10,4,2,4,1,0,2023-04-15,N,Equilíbrio,5,61.1,5,33.3
 48,Fluminense x Grêmio,Interestadual,Todas,10,Fluminense,Grêmio,52.1,10,4,2,4,1,0,2023-08-13,N,Equilíbrio,5,67.6,5,25.9
 49,Fluminense x Atlético-MG,Interestadual,Todas,10,Atlético-MG,Fluminense,52.1,10,4,2,4,1,0,2023-06-21,N,Equilíbrio,5,80.6,5,13.0
 50,São Paulo x Grêmio,Interestadual,Todas,10,São Paulo,Grêmio,50.0,10,5,0,5,0,0,2021-08-14,N,Equilíbrio,5,100.0,5,0.0
@@ -231,20 +231,20 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 32,Fluminense x Vasco,Local,Brasileirão,30,Vasco,Fluminense,52.2,14,6,4,4,0,0,2018-03-07,N,Equilíbrio,7,82.9,7,20.6
 33,Fluminense x Corinthians,Interestadual,Brasileirão,30,Fluminense,Corinthians,52.1,24,11,4,9,0,0,2015-05-24,N,Equilíbrio,12,60.0,12,44.3
 34,Cruzeiro x Atlético-MG,Local,Brasileirão,30,Atlético-MG,Cruzeiro,51.9,10,4,4,2,0,0,2019-01-27,N,Equilíbrio,5,42.3,5,61.5
-35,Vasco x São Paulo,Interestadual,Brasileirão,30,São Paulo,Vasco,51.2,26,11,7,8,0,0,2010-08-25,N,Equilíbrio,13,64.1,13,38.0
-36,Santos x Grêmio,Interestadual,Brasileirão,30,Grêmio,Santos,50.9,25,9,11,5,0,0,2012-09-30,N,Equilíbrio,13,63.1,12,37.7
-37,Flamengo x Palmeiras,Interestadual,Brasileirão,30,Flamengo,Palmeiras,50.4,24,8,11,5,0,0,2015-08-16,N,Equilíbrio,12,54.8,12,46.0
-38,São Paulo x Grêmio,Interestadual,Brasileirão,30,Grêmio,São Paulo,50.2,28,12,6,10,0,0,2012-08-12,N,Equilíbrio,14,77.6,14,22.9
-39,Corinthians x Grêmio,Interestadual,Brasileirão,30,Corinthians,Grêmio,50.0,26,9,11,6,0,0,2012-09-08,N,Equilíbrio,13,49.5,13,50.5
+35,Corinthians x Grêmio,Interestadual,Brasileirão,30,Corinthians,Grêmio,51.3,26,9,11,6,0,0,2013-07-31,N,Equilíbrio,13,51.3,13,51.3
+36,Vasco x São Paulo,Interestadual,Brasileirão,30,São Paulo,Vasco,51.2,26,11,7,8,0,0,2010-08-25,N,Equilíbrio,13,64.1,13,38.0
+37,Santos x Grêmio,Interestadual,Brasileirão,30,Grêmio,Santos,50.9,25,9,11,5,0,0,2012-09-30,N,Equilíbrio,13,63.1,12,37.7
+38,Flamengo x Palmeiras,Interestadual,Brasileirão,30,Flamengo,Palmeiras,50.4,24,8,11,5,0,0,2015-08-16,N,Equilíbrio,12,54.8,12,46.0
+39,São Paulo x Grêmio,Interestadual,Brasileirão,30,Grêmio,São Paulo,50.2,28,12,6,10,0,0,2012-08-12,N,Equilíbrio,14,77.6,14,22.9
 40,São Paulo x Santos,Local,Brasileirão,30,Santos,São Paulo,49.8,20,8,6,6,0,0,2016-06-26,N,Equilíbrio,10,65.3,10,34.0
 41,Flamengo x Fluminense,Local,Brasileirão,30,Flamengo,Fluminense,49.7,12,5,2,5,0,0,2021-05-15,N,Equilíbrio,6,44.1,6,55.6
 42,Santos x Cruzeiro,Interestadual,Brasileirão,30,Santos,Cruzeiro,49.5,26,11,6,9,0,0,2010-06-02,N,Equilíbrio,13,61.5,13,37.4
 43,Corinthians x São Paulo,Local,Brasileirão,30,São Paulo,Corinthians,49.4,17,6,7,4,0,0,2018-11-10,N,Equilíbrio,8,82.5,9,18.5
-44,Botafogo x Cruzeiro,Interestadual,Brasileirão,30,Cruzeiro,Botafogo,49.0,28,10,11,7,0,0,2010-05-26,N,Equilíbrio,14,46.3,14,51.7
-45,Fluminense x Botafogo,Local,Brasileirão,30,Botafogo,Fluminense,48.7,17,7,3,7,0,0,2017-11-04,N,Equilíbrio,9,54.8,8,42.1
-46,Fluminense x Atlético-MG,Interestadual,Brasileirão,30,Atlético-MG,Fluminense,48.7,26,10,8,8,0,0,2014-05-28,N,Equilíbrio,13,75.0,13,22.4
-47,Vasco x Cruzeiro,Interestadual,Brasileirão,30,Cruzeiro,Vasco,48.6,28,11,9,8,0,0,2010-08-28,N,Equilíbrio,14,56.6,14,40.6
-48,Vasco x Atlético-MG,Interestadual,Brasileirão,30,Atlético-MG,Vasco,48.6,28,12,5,11,0,0,2007-10-21,N,Equilíbrio,14,65.7,14,31.9
+44,Vasco x Atlético-MG,Interestadual,Brasileirão,30,Vasco,Atlético-MG,49.3,28,12,5,11,0,0,2008-07-31,N,Equilíbrio,14,58.5,14,40.1
+45,Botafogo x Cruzeiro,Interestadual,Brasileirão,30,Cruzeiro,Botafogo,49.0,28,10,11,7,0,0,2010-05-26,N,Equilíbrio,14,46.3,14,51.7
+46,Fluminense x Botafogo,Local,Brasileirão,30,Botafogo,Fluminense,48.7,17,7,3,7,0,0,2017-11-04,N,Equilíbrio,9,54.8,8,42.1
+47,Fluminense x Atlético-MG,Interestadual,Brasileirão,30,Atlético-MG,Fluminense,48.7,26,10,8,8,0,0,2014-05-28,N,Equilíbrio,13,75.0,13,22.4
+48,Vasco x Cruzeiro,Interestadual,Brasileirão,30,Cruzeiro,Vasco,48.6,28,11,9,8,0,0,2010-08-28,N,Equilíbrio,14,56.6,14,40.6
 49,Palmeiras x Atlético-MG,Interestadual,Brasileirão,30,Palmeiras,Atlético-MG,48.6,24,8,10,6,0,0,2015-05-09,N,Equilíbrio,12,48.0,12,49.2
 50,Fluminense x Santos,Interestadual,Brasileirão,30,Fluminense,Santos,48.2,30,12,7,11,0,0,2011-08-24,N,Equilíbrio,15,63.6,15,32.9
 51,Fluminense x Internacional,Interestadual,Brasileirão,30,Internacional,Fluminense,48.2,24,10,6,8,0,0,2014-06-01,N,Equilíbrio,12,70.6,12,25.4
@@ -285,33 +285,33 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 20,Flamengo x Fluminense,Local,Brasileirão,20,Flamengo,Fluminense,58.5,8,4,2,2,0,0,2023-04-01,N,Vantagem,4,59.4,4,57.6
 21,São Paulo x Cruzeiro,Interestadual,Brasileirão,20,São Paulo,Cruzeiro,58.0,18,10,2,6,0,0,2015-07-26,N,Vantagem,9,84.0,9,32.0
 22,Vasco x Internacional,Interestadual,Brasileirão,20,Internacional,Vasco,57.3,20,10,4,6,0,0,2012-07-28,N,Vantagem,10,66.7,10,47.9
-23,Vasco x Santos,Interestadual,Brasileirão,20,Santos,Vasco,57.0,16,8,3,5,0,0,2015-08-12,N,Vantagem,8,59.3,8,54.8
-24,Grêmio x Atlético-MG,Interestadual,Brasileirão,20,Grêmio,Atlético-MG,56.8,18,10,1,7,0,0,2017-08-06,N,Vantagem,9,81.0,9,32.7
-25,Internacional x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Internacional,56.7,18,9,3,6,0,0,2016-11-02,N,Vantagem,9,61.3,9,52.0
-26,Fluminense x Corinthians,Interestadual,Brasileirão,20,Fluminense,Corinthians,55.8,16,8,3,5,0,0,2019-08-22,N,Vantagem,8,60.6,8,51.1
-27,Flamengo x Botafogo,Local,Brasileirão,20,Flamengo,Botafogo,55.6,12,6,2,4,0,0,2020-03-07,N,Vantagem,6,29.3,6,81.8
-28,Vasco x Grêmio,Interestadual,Brasileirão,20,Grêmio,Vasco,55.6,20,10,4,6,0,0,2015-07-11,N,Vantagem,10,88.9,10,22.3
-29,Botafogo x Santos,Interestadual,Brasileirão,20,Santos,Botafogo,54.3,18,8,6,4,0,0,2014-10-01,N,Equilíbrio,9,73.3,9,35.3
-30,Fluminense x São Paulo,Interestadual,Brasileirão,20,Fluminense,São Paulo,54.2,20,9,5,6,0,0,2017-06-25,N,Equilíbrio,10,75.8,10,32.7
-31,Fluminense x Internacional,Interestadual,Brasileirão,20,Fluminense,Internacional,54.0,16,8,2,6,0,0,2019-08-03,N,Equilíbrio,8,79.1,8,29.5
-32,Palmeiras x Atlético-MG,Interestadual,Brasileirão,20,Palmeiras,Atlético-MG,53.0,14,6,4,4,0,0,2020-11-02,N,Equilíbrio,7,52.1,7,53.8
-33,Botafogo x Internacional,Interestadual,Brasileirão,20,Internacional,Botafogo,52.4,20,10,2,8,0,0,2014-04-27,N,Equilíbrio,10,69.1,10,35.8
-34,São Paulo x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,São Paulo,52.4,18,7,7,4,0,0,2018-05-05,N,Equilíbrio,9,78.2,9,26.5
-35,Fluminense x Vasco,Local,Brasileirão,20,Vasco,Fluminense,51.7,9,4,2,3,0,0,2020-12-13,N,Equilíbrio,5,87.7,4,7.6
-36,Corinthians x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Corinthians,51.7,18,8,5,5,0,0,2018-04-29,N,Equilíbrio,9,61.2,9,42.2
-37,São Paulo x Grêmio,Interestadual,Brasileirão,20,Grêmio,São Paulo,51.7,18,8,4,6,0,0,2017-07-24,N,Equilíbrio,9,90.0,9,13.3
-38,Corinthians x Grêmio,Interestadual,Brasileirão,20,Corinthians,Grêmio,51.4,18,6,9,3,0,0,2016-08-14,N,Equilíbrio,8,38.6,10,61.7
+23,Corinthians x Grêmio,Interestadual,Brasileirão,20,Corinthians,Grêmio,57.1,18,7,9,2,0,0,2017-06-25,N,Vantagem,9,46.3,9,68.0
+24,Vasco x Santos,Interestadual,Brasileirão,20,Santos,Vasco,57.0,16,8,3,5,0,0,2015-08-12,N,Vantagem,8,59.3,8,54.8
+25,Grêmio x Atlético-MG,Interestadual,Brasileirão,20,Grêmio,Atlético-MG,56.8,18,10,1,7,0,0,2017-08-06,N,Vantagem,9,81.0,9,32.7
+26,Internacional x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Internacional,56.7,18,9,3,6,0,0,2016-11-02,N,Vantagem,9,61.3,9,52.0
+27,Fluminense x Corinthians,Interestadual,Brasileirão,20,Fluminense,Corinthians,55.8,16,8,3,5,0,0,2019-08-22,N,Vantagem,8,60.6,8,51.1
+28,Flamengo x Botafogo,Local,Brasileirão,20,Flamengo,Botafogo,55.6,12,6,2,4,0,0,2020-03-07,N,Vantagem,6,29.3,6,81.8
+29,Vasco x Grêmio,Interestadual,Brasileirão,20,Grêmio,Vasco,55.6,20,10,4,6,0,0,2015-07-11,N,Vantagem,10,88.9,10,22.3
+30,Botafogo x Santos,Interestadual,Brasileirão,20,Santos,Botafogo,54.3,18,8,6,4,0,0,2014-10-01,N,Equilíbrio,9,73.3,9,35.3
+31,Fluminense x São Paulo,Interestadual,Brasileirão,20,Fluminense,São Paulo,54.2,20,9,5,6,0,0,2017-06-25,N,Equilíbrio,10,75.8,10,32.7
+32,Fluminense x Internacional,Interestadual,Brasileirão,20,Fluminense,Internacional,54.0,16,8,2,6,0,0,2019-08-03,N,Equilíbrio,8,79.1,8,29.5
+33,Palmeiras x Atlético-MG,Interestadual,Brasileirão,20,Palmeiras,Atlético-MG,53.0,14,6,4,4,0,0,2020-11-02,N,Equilíbrio,7,52.1,7,53.8
+34,Botafogo x Internacional,Interestadual,Brasileirão,20,Internacional,Botafogo,52.4,20,10,2,8,0,0,2014-04-27,N,Equilíbrio,10,69.1,10,35.8
+35,São Paulo x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,São Paulo,52.4,18,7,7,4,0,0,2018-05-05,N,Equilíbrio,9,78.2,9,26.5
+36,Fluminense x Vasco,Local,Brasileirão,20,Vasco,Fluminense,51.7,9,4,2,3,0,0,2020-12-13,N,Equilíbrio,5,87.7,4,7.6
+37,Corinthians x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Corinthians,51.7,18,8,5,5,0,0,2018-04-29,N,Equilíbrio,9,61.2,9,42.2
+38,São Paulo x Grêmio,Interestadual,Brasileirão,20,Grêmio,São Paulo,51.7,18,8,4,6,0,0,2017-07-24,N,Equilíbrio,9,90.0,9,13.3
 39,Fluminense x Botafogo,Local,Brasileirão,20,Botafogo,Fluminense,51.2,12,5,3,4,0,0,2020-10-04,N,Equilíbrio,6,62.6,6,40.2
 40,Corinthians x Cruzeiro,Interestadual,Brasileirão,20,Cruzeiro,Corinthians,51.0,15,6,5,4,0,0,2016-10-19,N,Equilíbrio,8,66.7,7,33.3
 41,São Paulo x Santos,Local,Brasileirão,20,Santos,São Paulo,50.7,13,5,5,3,0,0,2019-11-16,N,Equilíbrio,7,61.4,6,38.4
 42,Santos x Grêmio,Interestadual,Brasileirão,20,Grêmio,Santos,50.5,18,7,6,5,0,0,2016-06-29,N,Equilíbrio,9,67.3,9,33.3
-43,Corinthians x São Paulo,Local,Brasileirão,20,São Paulo,Corinthians,50.2,12,4,6,2,0,0,2021-06-30,N,Equilíbrio,6,78.4,6,21.2
-44,Botafogo x Cruzeiro,Interestadual,Brasileirão,20,Cruzeiro,Botafogo,50.0,18,6,9,3,0,0,2016-06-01,N,Equilíbrio,9,40.8,9,59.1
-45,Santos x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Santos,50.0,16,7,3,6,0,0,2018-08-12,N,Equilíbrio,8,81.8,8,18.2
-46,Botafogo x Corinthians,Interestadual,Brasileirão,20,Corinthians,Botafogo,49.7,20,9,3,8,0,0,2016-06-19,N,Equilíbrio,10,75.8,10,23.6
-47,Fluminense x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Fluminense,49.6,16,6,6,4,0,0,2019-08-10,N,Equilíbrio,8,78.8,8,20.5
-48,Vasco x São Paulo,Interestadual,Brasileirão,20,São Paulo,Vasco,49.5,17,7,4,6,0,0,2015-09-30,N,Equilíbrio,9,74.1,8,22.0
-49,Vasco x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Vasco,49.3,18,8,3,7,0,0,2013-09-22,N,Equilíbrio,9,59.7,9,39.3
+43,Vasco x Atlético-MG,Interestadual,Brasileirão,20,Vasco,Atlético-MG,50.3,18,8,3,7,0,0,2015-05-31,N,Equilíbrio,9,52.4,9,48.3
+44,Corinthians x São Paulo,Local,Brasileirão,20,São Paulo,Corinthians,50.2,12,4,6,2,0,0,2021-06-30,N,Equilíbrio,6,78.4,6,21.2
+45,Botafogo x Cruzeiro,Interestadual,Brasileirão,20,Cruzeiro,Botafogo,50.0,18,6,9,3,0,0,2016-06-01,N,Equilíbrio,9,40.8,9,59.1
+46,Santos x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Santos,50.0,16,7,3,6,0,0,2018-08-12,N,Equilíbrio,8,81.8,8,18.2
+47,Botafogo x Corinthians,Interestadual,Brasileirão,20,Corinthians,Botafogo,49.7,20,9,3,8,0,0,2016-06-19,N,Equilíbrio,10,75.8,10,23.6
+48,Fluminense x Atlético-MG,Interestadual,Brasileirão,20,Atlético-MG,Fluminense,49.6,16,6,6,4,0,0,2019-08-10,N,Equilíbrio,8,78.8,8,20.5
+49,Vasco x São Paulo,Interestadual,Brasileirão,20,São Paulo,Vasco,49.5,17,7,4,6,0,0,2015-09-30,N,Equilíbrio,9,74.1,8,22.0
 50,Corinthians x Internacional,Interestadual,Brasileirão,20,Internacional,Corinthians,49.3,18,5,11,2,0,0,2018-05-27,N,Equilíbrio,9,56.5,9,42.2
 51,Palmeiras x Cruzeiro,Interestadual,Brasileirão,20,Palmeiras,Cruzeiro,49.3,16,6,5,5,0,0,2016-06-25,N,Equilíbrio,8,67.4,8,31.1
 52,Cruzeiro x Atlético-MG,Local,Brasileirão,20,Atlético-MG,Cruzeiro,49.2,8,3,3,2,0,0,2022-04-02,N,Equilíbrio,4,31.8,4,66.7
@@ -334,11 +334,11 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 3,Grêmio x Cruzeiro,Interestadual,Brasileirão,10,Cruzeiro,Grêmio,79.2,8,6,1,1,0,0,2023-04-22,N,Freguesia,4,83.3,4,75.0
 4,Flamengo x Atlético-MG,Interestadual,Brasileirão,10,Flamengo,Atlético-MG,77.8,6,4,2,0,0,0,2024-07-03,N,Freguesia,3,77.8,3,77.8
 5,Vasco x Corinthians,Interestadual,Brasileirão,10,Corinthians,Vasco,75.0,8,6,0,2,0,0,2023-07-29,N,Freguesia,4,100.0,4,50.0
-6,Vasco x Botafogo,Local,Brasileirão,10,Botafogo,Vasco,72.2,6,4,1,1,0,0,2024-06-29,N,Freguesia,3,66.7,3,77.8
-7,Corinthians x Palmeiras,Local,Brasileirão,10,Palmeiras,Corinthians,66.7,4,2,2,0,0,0,2025-02-06,N,Freguesia,2,100.0,2,33.3
-8,Flamengo x Corinthians,Interestadual,Brasileirão,10,Flamengo,Corinthians,66.7,7,4,2,1,0,0,2023-10-07,N,Freguesia,3,100.0,4,41.7
-9,Flamengo x Grêmio,Interestadual,Brasileirão,10,Flamengo,Grêmio,66.7,8,5,1,2,0,0,2023-06-11,N,Freguesia,4,83.3,4,50.0
-10,Corinthians x Grêmio,Interestadual,Brasileirão,10,Corinthians,Grêmio,66.7,8,4,4,0,0,0,2021-12-05,N,Freguesia,4,50.0,4,83.3
+6,Corinthians x Grêmio,Interestadual,Brasileirão,10,Corinthians,Grêmio,75.0,8,5,3,0,0,0,2023-09-18,N,Freguesia,4,66.7,4,83.3
+7,Vasco x Botafogo,Local,Brasileirão,10,Botafogo,Vasco,72.2,6,4,1,1,0,0,2024-06-29,N,Freguesia,3,66.7,3,77.8
+8,Corinthians x Palmeiras,Local,Brasileirão,10,Palmeiras,Corinthians,66.7,4,2,2,0,0,0,2025-02-06,N,Freguesia,2,100.0,2,33.3
+9,Flamengo x Corinthians,Interestadual,Brasileirão,10,Flamengo,Corinthians,66.7,7,4,2,1,0,0,2023-10-07,N,Freguesia,3,100.0,4,41.7
+10,Flamengo x Grêmio,Interestadual,Brasileirão,10,Flamengo,Grêmio,66.7,8,5,1,2,0,0,2023-06-11,N,Freguesia,4,83.3,4,50.0
 11,Palmeiras x Grêmio,Interestadual,Brasileirão,10,Palmeiras,Grêmio,66.7,10,6,2,2,0,0,2021-07-07,N,Freguesia,5,100.0,5,33.3
 12,Internacional x Atlético-MG,Interestadual,Brasileirão,10,Atlético-MG,Internacional,66.7,10,6,2,2,0,0,2022-04-10,N,Freguesia,5,80.0,5,53.3
 13,Flamengo x Santos,Interestadual,Brasileirão,10,Flamengo,Santos,63.3,10,6,1,3,0,0,2021-08-28,N,Vantagem clara,5,60.0,5,66.7
@@ -362,7 +362,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 31,Santos x Grêmio,Interestadual,Brasileirão,10,Grêmio,Santos,55.6,9,4,3,2,0,0,2020-12-16,N,Vantagem,5,73.3,4,33.3
 32,Fluminense x Palmeiras,Interestadual,Brasileirão,10,Fluminense,Palmeiras,54.2,8,4,1,3,0,0,2023-08-05,N,Equilíbrio,4,75.0,4,33.3
 33,Vasco x São Paulo,Interestadual,Brasileirão,10,São Paulo,Vasco,54.2,8,4,1,3,0,0,2021-07-28,N,Equilíbrio,4,75.0,4,33.3
-34,Vasco x Atlético-MG,Interestadual,Brasileirão,10,Vasco,Atlético-MG,54.2,8,4,1,3,0,0,2021-01-23,N,Equilíbrio,5,66.7,3,33.3
+34,Vasco x Atlético-MG,Interestadual,Brasileirão,10,Vasco,Atlético-MG,54.2,8,4,1,3,0,0,2023-04-15,N,Equilíbrio,4,58.3,4,50.0
 35,Corinthians x Atlético-MG,Interestadual,Brasileirão,10,Corinthians,Atlético-MG,54.2,8,3,4,1,0,0,2023-05-17,N,Equilíbrio,4,66.7,4,41.7
 36,Botafogo x Internacional,Interestadual,Brasileirão,10,Botafogo,Internacional,53.3,10,5,1,4,0,0,2022-06-19,N,Equilíbrio,5,66.7,5,40.0
 37,Corinthians x São Paulo,Local,Brasileirão,10,São Paulo,Corinthians,52.4,7,3,2,2,0,0,2023-09-30,N,Equilíbrio,4,83.3,3,11.1
@@ -434,7 +434,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 37,Flamengo x Cruzeiro,Interestadual,Copas,30,Flamengo,Cruzeiro,48.9,8,3,3,2,2,2,2013-08-21,N,Equilíbrio,4,56.9,4,42.7
 38,Palmeiras x Cruzeiro,Interestadual,Copas,30,Cruzeiro,Palmeiras,47.6,6,1,3,2,2,1,2011-05-29,N,Equilíbrio,3,23.8,3,47.6
 39,Vasco x Botafogo,Local,Copas,30,Botafogo,Vasco,44.4,4,1,3,0,1,1,2018-06-02,N,Equilíbrio,2,60.0,2,33.3
-40,Corinthians x Grêmio,Interestadual,Copas,30,Corinthians,Grêmio,42.2,4,0,4,0,1,1,2012-09-08,N,Equilíbrio,2,33.3,2,33.3
+40,Corinthians x Grêmio,Interestadual,Copas,30,Corinthians,Grêmio,42.2,4,0,4,0,1,1,2013-07-31,N,Equilíbrio,2,33.3,2,33.3
 41,Flamengo x Botafogo,Local,Copas,30,Flamengo,Botafogo,100.0,2,2,0,0,2,0,2017-08-23,S,Freguesia,1,100.0,1,100.0
 42,Corinthians x Palmeiras,Local,Copas,30,Corinthians,Palmeiras,100.0,2,2,0,0,1,0,2019-08-04,S,Freguesia,1,100.0,1,100.0
 43,Botafogo x Santos,Interestadual,Copas,30,Santos,Botafogo,100.0,2,2,0,0,1,0,2009-09-20,S,Freguesia,1,100.0,1,100.0
@@ -443,7 +443,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 46,Palmeiras x Santos,Local,Copas,30,Palmeiras,Santos,85.7,3,2,1,0,2,0,2018-03-27,S,Freguesia,2,100.0,1,33.3
 47,Grêmio x Internacional,Local,Copas,30,Grêmio,Internacional,84.6,3,2,1,0,2,0,2020-08-05,S,Freguesia,1,100.0,2,60.0
 48,Flamengo x Fluminense,Local,Copas,30,Flamengo,Fluminense,77.8,2,1,1,0,1,0,2021-05-15,S,Freguesia,1,100.0,1,33.3
-49,Vasco x Atlético-MG,Interestadual,Copas,30,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2007-10-21,S,Freguesia,1,100.0,1,33.3
+49,Vasco x Atlético-MG,Interestadual,Copas,30,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2008-07-31,S,Freguesia,1,100.0,1,33.3
 50,Botafogo x Grêmio,Interestadual,Copas,30,Grêmio,Botafogo,77.8,2,1,1,0,1,0,2010-09-04,S,Freguesia,1,100.0,1,33.3
 51,São Paulo x Grêmio,Interestadual,Copas,30,Grêmio,São Paulo,77.8,2,1,1,0,1,0,2012-08-12,S,Freguesia,1,100.0,1,33.3
 52,Corinthians x São Paulo,Local,Copas,30,São Paulo,Corinthians,66.7,2,1,0,1,1,0,2018-11-10,S,Freguesia,1,100.0,1,0.0
@@ -487,7 +487,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 34,Palmeiras x Santos,Local,Copas,20,Palmeiras,Santos,77.8,2,1,1,0,1,0,2021-05-06,S,Freguesia,1,100.0,1,33.3
 35,Grêmio x Internacional,Local,Copas,20,Grêmio,Internacional,77.8,2,1,1,0,1,0,2022-03-19,S,Freguesia,1,100.0,1,33.3
 36,Vasco x Corinthians,Interestadual,Copas,20,Corinthians,Vasco,77.8,2,1,1,0,1,0,2015-07-29,S,Freguesia,1,33.3,1,100.0
-37,Vasco x Atlético-MG,Interestadual,Copas,20,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2013-09-22,S,Freguesia,1,100.0,1,33.3
+37,Vasco x Atlético-MG,Interestadual,Copas,20,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2015-05-31,S,Freguesia,1,100.0,1,33.3
 38,Botafogo x Grêmio,Interestadual,Copas,20,Grêmio,Botafogo,77.8,2,1,1,0,1,0,2016-09-04,S,Freguesia,1,100.0,1,33.3
 39,São Paulo x Grêmio,Interestadual,Copas,20,Grêmio,São Paulo,77.8,2,1,1,0,1,0,2017-07-24,S,Freguesia,1,100.0,1,33.3
 40,São Paulo x Atlético-MG,Interestadual,Copas,20,Atlético-MG,São Paulo,77.8,2,1,1,0,1,0,2018-05-05,S,Freguesia,1,33.3,1,100.0
@@ -506,7 +506,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 53,Santos x Internacional,Interestadual,Copas,20,Internacional,Santos,66.7,2,1,0,1,1,0,2016-05-29,S,Freguesia,1,100.0,1,0.0
 54,Vasco x Botafogo,Local,Copas,20,Vasco,Botafogo,55.6,2,0,2,0,1,0,2021-03-21,S,Vantagem,1,33.3,1,33.3
 55,Botafogo x São Paulo,Interestadual,Copas,20,Botafogo,São Paulo,55.6,2,0,2,0,1,0,2017-07-29,S,Vantagem,1,33.3,1,33.3
-56,Corinthians x Grêmio,Interestadual,Copas,20,Corinthians,Grêmio,55.6,2,0,2,0,1,0,2016-08-14,S,Vantagem,1,33.3,1,33.3
+56,Corinthians x Grêmio,Interestadual,Copas,20,Corinthians,Grêmio,55.6,2,0,2,0,1,0,2017-06-25,S,Vantagem,1,33.3,1,33.3
 1,Fluminense x Internacional,Interestadual,Copas,10,Fluminense,Internacional,86.7,3,2,1,0,2,0,2023-10-04,N,Freguesia,1,33.3,2,100.0
 2,Flamengo x Palmeiras,Interestadual,Copas,10,Flamengo,Palmeiras,81.8,3,2,0,1,2,0,2023-11-08,N,Freguesia,1,100.0,1,0.0
 3,Fluminense x Vasco,Local,Copas,10,Vasco,Fluminense,72.2,4,2,1,1,2,0,2025-05-24,N,Freguesia,2,66.7,2,50.0
@@ -529,7 +529,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 20,Flamengo x São Paulo,Interestadual,Copas,10,São Paulo,Flamengo,77.8,2,1,1,0,1,0,2023-08-13,S,Freguesia,1,33.3,1,100.0
 21,Flamengo x Cruzeiro,Interestadual,Copas,10,Flamengo,Cruzeiro,77.8,2,1,1,0,1,0,2023-05-27,S,Freguesia,1,100.0,1,33.3
 22,Vasco x Corinthians,Interestadual,Copas,10,Corinthians,Vasco,77.8,2,1,1,0,1,0,2023-07-29,S,Freguesia,1,33.3,1,100.0
-23,Vasco x Atlético-MG,Interestadual,Copas,10,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2021-01-23,S,Freguesia,1,100.0,1,33.3
+23,Vasco x Atlético-MG,Interestadual,Copas,10,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2023-04-15,S,Freguesia,1,100.0,1,33.3
 24,Palmeiras x Atlético-MG,Interestadual,Copas,10,Palmeiras,Atlético-MG,77.8,2,1,1,0,1,0,2023-05-28,S,Freguesia,1,33.3,1,100.0
 25,São Paulo x Atlético-MG,Interestadual,Copas,10,Atlético-MG,São Paulo,77.8,2,1,1,0,1,0,2023-08-06,S,Freguesia,1,33.3,1,100.0
 26,Grêmio x Cruzeiro,Interestadual,Copas,10,Grêmio,Cruzeiro,77.8,2,1,1,0,1,0,2023-04-22,S,Freguesia,1,33.3,1,100.0
@@ -544,7 +544,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 35,Santos x Atlético-MG,Interestadual,Copas,10,Atlético-MG,Santos,66.7,2,1,0,1,1,0,2022-06-11,S,Freguesia,1,100.0,1,0.0
 36,Vasco x Botafogo,Local,Copas,10,Vasco,Botafogo,55.6,2,0,2,0,1,0,2024-06-29,S,Vantagem,1,33.3,1,33.3
 37,Botafogo x São Paulo,Interestadual,Copas,10,Botafogo,São Paulo,55.6,2,0,2,0,1,0,2023-04-15,S,Vantagem,1,33.3,1,33.3
-38,Corinthians x Grêmio,Interestadual,Copas,10,Corinthians,Grêmio,55.6,2,0,2,0,1,0,2021-12-05,S,Vantagem,1,33.3,1,33.3
+38,Corinthians x Grêmio,Interestadual,Copas,10,Corinthians,Grêmio,55.6,2,0,2,0,1,0,2023-09-18,S,Vantagem,1,33.3,1,33.3
 39,Santos x Cruzeiro,Interestadual,Copas,10,Santos,Cruzeiro,50.0,1,1,0,0,0,1,2018-08-15,S,Equilíbrio,0,,1,100.0
 1,Flamengo x Vasco,Local,Mata-mata,30,Flamengo,Vasco,96.2,9,8,1,0,5,0,2018-09-15,N,Freguesia,4,100.0,5,89.3
 2,Flamengo x Grêmio,Interestadual,Mata-mata,30,Flamengo,Grêmio,90.0,8,6,2,0,4,0,2015-11-01,N,Freguesia,4,100.0,4,70.0
@@ -593,11 +593,11 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 45,Flamengo x Cruzeiro,Interestadual,Mata-mata,30,Flamengo,Cruzeiro,48.9,8,3,3,2,2,2,2013-08-21,N,Equilíbrio,4,56.9,4,42.7
 46,Palmeiras x Cruzeiro,Interestadual,Mata-mata,30,Cruzeiro,Palmeiras,47.6,6,1,3,2,2,1,2011-05-29,N,Equilíbrio,3,23.8,3,47.6
 47,Vasco x Botafogo,Local,Mata-mata,30,Vasco,Botafogo,43.6,6,1,3,2,2,1,2018-06-02,N,Equilíbrio,3,26.7,3,36.0
-48,Corinthians x Grêmio,Interestadual,Mata-mata,30,Corinthians,Grêmio,42.2,4,0,4,0,1,1,2012-09-08,N,Equilíbrio,2,33.3,2,33.3
+48,Corinthians x Grêmio,Interestadual,Mata-mata,30,Corinthians,Grêmio,42.2,4,0,4,0,1,1,2013-07-31,N,Equilíbrio,2,33.3,2,33.3
 49,Botafogo x Santos,Interestadual,Mata-mata,30,Santos,Botafogo,100.0,2,2,0,0,1,0,2009-09-20,S,Freguesia,1,100.0,1,100.0
 50,Botafogo x Cruzeiro,Interestadual,Mata-mata,30,Cruzeiro,Botafogo,100.0,2,2,0,0,1,0,2010-05-26,S,Freguesia,1,100.0,1,100.0
 51,Internacional x Cruzeiro,Interestadual,Mata-mata,30,Internacional,Cruzeiro,100.0,2,2,0,0,1,0,2008-11-30,S,Freguesia,1,100.0,1,100.0
-52,Vasco x Atlético-MG,Interestadual,Mata-mata,30,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2007-10-21,S,Freguesia,1,100.0,1,33.3
+52,Vasco x Atlético-MG,Interestadual,Mata-mata,30,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2008-07-31,S,Freguesia,1,100.0,1,33.3
 53,Botafogo x Grêmio,Interestadual,Mata-mata,30,Grêmio,Botafogo,77.8,2,1,1,0,1,0,2010-09-04,S,Freguesia,1,100.0,1,33.3
 54,São Paulo x Grêmio,Interestadual,Mata-mata,30,Grêmio,São Paulo,77.8,2,1,1,0,1,0,2012-08-12,S,Freguesia,1,100.0,1,33.3
 55,Flamengo x Santos,Interestadual,Mata-mata,30,Flamengo,Santos,66.7,2,1,0,1,1,0,2012-06-17,S,Freguesia,1,100.0,1,0.0
@@ -643,7 +643,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 38,Santos x Grêmio,Interestadual,Mata-mata,20,Santos,Grêmio,80.4,2,1,1,0,1,0,2016-06-29,S,Freguesia,1,100.0,1,33.3
 39,Internacional x Atlético-MG,Interestadual,Mata-mata,20,Atlético-MG,Internacional,79.2,2,1,1,0,2,0,2016-11-02,S,Freguesia,1,33.3,1,100.0
 40,Vasco x Corinthians,Interestadual,Mata-mata,20,Corinthians,Vasco,77.8,2,1,1,0,1,0,2015-07-29,S,Freguesia,1,33.3,1,100.0
-41,Vasco x Atlético-MG,Interestadual,Mata-mata,20,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2013-09-22,S,Freguesia,1,100.0,1,33.3
+41,Vasco x Atlético-MG,Interestadual,Mata-mata,20,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2015-05-31,S,Freguesia,1,100.0,1,33.3
 42,Botafogo x Grêmio,Interestadual,Mata-mata,20,Grêmio,Botafogo,77.8,2,1,1,0,1,0,2016-09-04,S,Freguesia,1,100.0,1,33.3
 43,São Paulo x Grêmio,Interestadual,Mata-mata,20,Grêmio,São Paulo,77.8,2,1,1,0,1,0,2017-07-24,S,Freguesia,1,100.0,1,33.3
 44,São Paulo x Atlético-MG,Interestadual,Mata-mata,20,Atlético-MG,São Paulo,77.8,2,1,1,0,1,0,2018-05-05,S,Freguesia,1,33.3,1,100.0
@@ -659,7 +659,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 54,São Paulo x Cruzeiro,Interestadual,Mata-mata,20,Cruzeiro,São Paulo,66.7,2,1,0,1,1,0,2015-07-26,S,Freguesia,1,0.0,1,100.0
 55,Santos x Internacional,Interestadual,Mata-mata,20,Internacional,Santos,66.7,2,1,0,1,1,0,2016-05-29,S,Freguesia,1,100.0,1,0.0
 56,Botafogo x São Paulo,Interestadual,Mata-mata,20,Botafogo,São Paulo,55.6,2,0,2,0,1,0,2017-07-29,S,Vantagem,1,33.3,1,33.3
-57,Corinthians x Grêmio,Interestadual,Mata-mata,20,Corinthians,Grêmio,55.6,2,0,2,0,1,0,2016-08-14,S,Vantagem,1,33.3,1,33.3
+57,Corinthians x Grêmio,Interestadual,Mata-mata,20,Corinthians,Grêmio,55.6,2,0,2,0,1,0,2017-06-25,S,Vantagem,1,33.3,1,33.3
 1,Corinthians x Palmeiras,Local,Mata-mata,10,Corinthians,Palmeiras,90.5,4,3,1,0,2,0,2025-02-06,N,Freguesia,2,71.4,2,100.0
 2,Fluminense x Internacional,Interestadual,Mata-mata,10,Fluminense,Internacional,86.7,3,2,1,0,2,0,2023-10-04,N,Freguesia,1,33.3,2,100.0
 3,Flamengo x Palmeiras,Interestadual,Mata-mata,10,Flamengo,Palmeiras,81.8,3,2,0,1,2,0,2023-11-08,N,Freguesia,1,100.0,1,0.0
@@ -686,7 +686,7 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 24,Flamengo x São Paulo,Interestadual,Mata-mata,10,São Paulo,Flamengo,77.8,2,1,1,0,1,0,2023-08-13,S,Freguesia,1,33.3,1,100.0
 25,Flamengo x Cruzeiro,Interestadual,Mata-mata,10,Flamengo,Cruzeiro,77.8,2,1,1,0,1,0,2023-05-27,S,Freguesia,1,100.0,1,33.3
 26,Vasco x Corinthians,Interestadual,Mata-mata,10,Corinthians,Vasco,77.8,2,1,1,0,1,0,2023-07-29,S,Freguesia,1,33.3,1,100.0
-27,Vasco x Atlético-MG,Interestadual,Mata-mata,10,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2021-01-23,S,Freguesia,1,100.0,1,33.3
+27,Vasco x Atlético-MG,Interestadual,Mata-mata,10,Atlético-MG,Vasco,77.8,2,1,1,0,1,0,2023-04-15,S,Freguesia,1,100.0,1,33.3
 28,Palmeiras x Atlético-MG,Interestadual,Mata-mata,10,Palmeiras,Atlético-MG,77.8,2,1,1,0,1,0,2023-05-28,S,Freguesia,1,33.3,1,100.0
 29,São Paulo x Atlético-MG,Interestadual,Mata-mata,10,Atlético-MG,São Paulo,77.8,2,1,1,0,1,0,2023-08-06,S,Freguesia,1,33.3,1,100.0
 30,Grêmio x Cruzeiro,Interestadual,Mata-mata,10,Grêmio,Cruzeiro,77.8,2,1,1,0,1,0,2023-04-22,S,Freguesia,1,33.3,1,100.0
@@ -701,5 +701,5 @@ pos,classico,tipo,filtro,janela,dominante,fregues,indice,jogos,v,e,d,mm_dom,mm_f
 39,Santos x Atlético-MG,Interestadual,Mata-mata,10,Atlético-MG,Santos,66.7,2,1,0,1,1,0,2022-06-11,S,Freguesia,1,100.0,1,0.0
 40,Vasco x Botafogo,Local,Mata-mata,10,Vasco,Botafogo,55.6,2,0,2,0,1,0,2024-06-29,S,Vantagem,1,33.3,1,33.3
 41,Botafogo x São Paulo,Interestadual,Mata-mata,10,Botafogo,São Paulo,55.6,2,0,2,0,1,0,2023-04-15,S,Vantagem,1,33.3,1,33.3
-42,Corinthians x Grêmio,Interestadual,Mata-mata,10,Corinthians,Grêmio,55.6,2,0,2,0,1,0,2021-12-05,S,Vantagem,1,33.3,1,33.3
+42,Corinthians x Grêmio,Interestadual,Mata-mata,10,Corinthians,Grêmio,55.6,2,0,2,0,1,0,2023-09-18,S,Vantagem,1,33.3,1,33.3
 43,Santos x Cruzeiro,Interestadual,Mata-mata,10,Santos,Cruzeiro,50.0,1,1,0,0,0,1,2018-08-15,S,Equilíbrio,0,,1,100.0
